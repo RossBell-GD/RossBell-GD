@@ -11,12 +11,12 @@
   <a href="mailto:rossbellgd@gmail.com">Email</a>
 </p>
 
-I'm a game and software developer currently completing my final year at University College Cork. My interests include gameplay programming, software engineering, procedural systems and interactive technologies. I develop independent games through RDBI.
+I'm a game and software developer currently completing my final year at University College Cork. My interests include game/software development and teaching I develop and publish independent games through RDBI.
 
 ## 01 / Currently building
 
-- **SOHLA** — A mobile puzzle game with deterministic procedural generation and daily challenges.
-- **Gamified movement tracking** — A non-clinical research prototype exploring webcam-based exercise for hypermobility.
+- **SOHLA** - A mobile puzzle game with deterministic procedural generation and daily challenges.
+- **Gamified movement tracking** - A non-clinical research prototype exploring webcam-based exercise for hypermobility.
 
 ## 02 / Selected projects
 
@@ -29,7 +29,7 @@ I'm a game and software developer currently completing my final year at Universi
     </td>
     <td valign="middle">
       <h3>SOHLA</h3>
-      <sub>Unity | C# | Mobile</sub>
+      <sub>Unity | C# | Mobile (Android)</sub>
       <p>Procedurally generated mobile puzzle game.</p>
       <ul>
         <li>Seed-based level generation.</li>
@@ -37,6 +37,41 @@ I'm a game and software developer currently completing my final year at Universi
         <li>Customisable themes.</li>
       </ul>
       <a href="https://rdbi.ie">View project</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220" valign="middle">
+      <img src="assets/projects/pixel-plane.webp"
+           alt="Pixel Plane"
+           width="220">
+    </td>
+    <td valign="middle">
+      <h3>Pixel Plane</h3>
+      <sub>Unity | C# | Mobile (Android)</sub>
+      <p>Top-Down Mobile Arcade Game.</p>
+      <ul>
+        <li>Progressive Difficulty.</li>
+        <li>Fast Paced Gameplay.</li>
+        <li>Unlockable Skins.</li>
+      </ul>
+      <a href="http://rdbi.ie/pixel-plane/">View project</a>
+    </td>
+  </tr>
+    <tr>
+    <td width="220" valign="middle">
+      <img src="assets/projects/movement-tracking.svg"
+           alt="Pixel Plane"
+           width="220">
+    </td>
+    <td valign="middle">
+      <h3>Hypermobility Exergame  Project</h3>
+      <sub>Unity | C# | Python | OpenCV</sub>
+      <p>Webcam-based Exergaming System</p>
+      <ul>
+        <li>OpenCV Computer Vision</li>
+        <li>Unity Gamification</li>
+      </ul>
+      <p> Project Link Coming Soon </p>
     </td>
   </tr>
 </table>
@@ -49,19 +84,19 @@ I'm a game and software developer currently completing my final year at Universi
 
 **Tools and technologies**
 
-![Tools](https://skillicons.dev/icons?i=unity,git,github,gcp,opencv,wordpress)
+![Tools](https://skillicons.dev/icons?i=unity,git,github,gcp,wordpress,vscode,visualstudio)
 
 ## 04 / Professional experience
 
 | Role | Focus |
 | --- | --- |
-| **Independent Game Developer — RDBI** | Game design, development, publishing and ongoing projects |
-| **Software Engineering Intern — NetApp** | C# features, bug fixes, refactoring, code reviews and Python anomaly detection pipelines |
+| **Independent Game Developer: RDBI** | Game design, development, publishing and ongoing projects |
+| **Software Engineering Intern: NetApp** | C# features, bug fixes, refactoring, code reviews and Python anomaly detection pipelines |
 
 ## 05 / Education
 
-**University College Cork — BA Digital Humanities & IT**  
-Digital Humanities major · Philosophy minor · Final year
+**University College Cork - BA Digital Humanities & IT**  
+Digital Humanities major - Philosophy minor - Final year
 
 Final-year research: webcam-based movement tracking and gamified exercise.
 
@@ -70,14 +105,3 @@ Final-year research: webcam-based movement tracking and gamified exercise.
 - Volunteer youth leader with Scouting Ireland.
 - Volunteer coding mentor, supporting young learners with programming and game development.
 - Final-year academic class representative.
-
-## 07 / GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=RossBell-GD&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=RossBell-GD&amp;show_icons=true&amp;theme=default&amp;hide_border=true">
-</picture>
-
----
-
-<p align="center">Design. Develop. Iterate.</p>
